@@ -1,0 +1,11 @@
+{
+  "nav_profile": "Perfil",
+  "nav_about": "Enfoque",
+  "nav_skills": "Skills",
+  "nav_projects": "Proyectos",
+  "nav_contact": "Contacto",
+
+  "hero_role": "DevOps Engineer | Cloud & GitOps Specialist",
+
+  "hero_description": "Diseño, despliego y opero infraestructura en la nube con enfoque práctico en Terraform, contenedores, arquitecturas CI/CD bajo filosofía GitOps, seguridad, observabilidad y troubleshooting para entornos reales."
+}

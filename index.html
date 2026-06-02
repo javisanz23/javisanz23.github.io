@@ -9,24 +9,24 @@
 </head>
 <body id="top">
 
- <nav class="navbar">
+  <nav class="navbar">
     <div class="nav-container">
       <div class="nav-logo">
         <span class="logo-box">FS</span> Francisco Javier
       </div>
+      
       <div class="nav-links">
-        <a href="#top"><i class="fa-solid fa-user"></i> Perfil</a>
-        <a href="#about"><i class="fa-solid fa-address-card"></i> Enfoque</a>
-        <a href="#skills"><i class="fa-solid fa-brain"></i> Skills</a>
-        <a href="#projects"><i class="fa-solid fa-cubes"></i> Proyectos</a>
-        <a href="#contact"><i class="fa-solid fa-paper-plane"></i> Contacto</a>
+        <a href="#top"><i class="fa-solid fa-user"></i> <span data-i18n="nav_profile">Perfil</span></a>
+        <a href="#about"><i class="fa-solid fa-address-card"></i> <span data-i18n="nav_about">Enfoque</span></a>
+        <a href="#skills"><i class="fa-solid fa-brain"></i> <span data-i18n="nav_skills">Skills</span></a>
+        <a href="#projects"><i class="fa-solid fa-cubes"></i> <span data-i18n="nav_projects">Proyectos</span></a>
+        <a href="#contact"><i class="fa-solid fa-paper-plane"></i> <span data-i18n="nav_contact">Contacto</span></a>
       </div>
       
-      <!-- Movido fuera de los links, pegado a la derecha del contenedor -->
       <div class="lang-selector">
-        <span class="active" style="color: #38bdf8;">ES</span>
+        <span id="btn-es" onclick="setLanguage('es')" style="color: #38bdf8; cursor: pointer; font-weight: bold;">ES</span>
         <span style="color: #64748b;">|</span>
-        <span style="color: #64748b;">EN</span>
+        <span id="btn-en" onclick="setLanguage('en')" style="color: #64748b; cursor: pointer;">EN</span>
       </div>
     </div>
   </nav>
@@ -45,24 +45,25 @@
         
         <div class="hero-main-content">
           <div class="hero-badge" style="margin-bottom: 10px; display: inline-block;">
-            <span class="status-dot"></span> Disponible para roles DevOps / Cloud Engineer
+            <span class="status-dot"></span>
+            <span data-i18n="hero_available">Disponible para roles DevOps / Cloud Engineer</span>
           </div>
           <h1>Francisco Javier Sánchez</h1>
-          <p class="subtitle">DevOps Engineer | Cloud & GitOps Specialist</p>
-          <p class="description">
+          <p class="subtitle" data-i18n="hero_role">DevOps Engineer | Cloud & GitOps Specialist</p>
+          <p class="description" data-i18n="hero_description">
             Diseño, despliego y opero infraestructura en la nube con enfoque práctico en Terraform, contenedores, arquitecturas CI/CD bajo filosofía GitOps, seguridad, observabilidad y troubleshooting para entornos reales.
           </p>
           <div class="hero-meta-tags">
-            <span>📍 España - Remoto</span>
+            <span>📍 <span data-i18n="hero_location">España - Remoto</span></span>
             <span>☁️ AWS / Azure | Infrastructure as Code</span>
           </div>
         </div>
         
         <div class="hero-side-actions">
-          <a href="CV_Francisco_Javier.pdf" download="Javier_Sánchez_CV.pdf" class="btn btn-cv"><i class="fas fa-file-pdf"></i> Descargar CV</a>
+          <a href="CV_Francisco_Javier.pdf" download="Francisco_Javier_Sanchez_CV.pdf" class="btn btn-cv"><i class="fas fa-file-pdf"></i> <span data-i18n="btn_cv">Descargar CV</span></a>
           <a href="https://www.linkedin.com/in/f%C2%BA-javier-s%C3%A1nchez-cabezuelo-698a7b3bb/" target="_blank" rel="noopener noreferrer" class="btn btn-linkedin"><i class="fab fa-linkedin"></i> LinkedIn</a>
           <a href="https://github.com/javisanz23" target="_blank" rel="noopener noreferrer" class="btn btn-github"><i class="fab fa-github"></i> GitHub</a>
-</div>
+        </div>
 
       </div>
     </div>
@@ -72,9 +73,9 @@
     <section class="about-section" id="about">
       <div class="about-container">
         <div class="about-left">
-          <p class="section-tag">ENFOQUE</p>
-          <h2>Cultura GitOps y Automatización End-to-End</h2>
-          <p>
+          <p class="section-tag" data-i18n="tag_focus">ENFOQUE</p>
+          <h2 data-i18n="about_title">Cultura GitOps y Automatización End-to-End</h2>
+          <p data-i18n="about_desc">
             Como DevOps Engineer, mi enfoque consiste en erradicar los procesos manuales y asegurar la reproducibilidad de los entornos productivos. Diseño sistemas capaces de escalar de forma elástica, monitorizando la salud del software en tiempo real y garantizando la inmutabilidad de la infraestructura.
           </p>
         </div>
@@ -82,22 +83,22 @@
           <div class="about-card">
             <div class="card-icon"><i class="fas fa-code-branch"></i></div>
             <div class="card-text">
-              <h3>Estrategias de Branching y CI/CD</h3>
-              <p>Diseño de pipelines con disparadores automatizados basados en ramas Feature y GitFlow, controlando la compilación, testing y versionado dinámico.</p>
+              <h3 data-i18n="about_c1_title">Estrategias de Branching y CI/CD</h3>
+              <p data-i18n="about_c1_desc">Diseño de pipelines con disparadores automatizados basados en ramas Feature y GitFlow, controlando la compilación, testing y versionado dinámico.</p>
             </div>
           </div>
           <div class="about-card">
             <div class="card-icon"><i class="fas fa-cubes"></i></div>
             <div class="card-text">
-              <h3>Orquestación y Resiliencia</h3>
-              <p>Administración avanzada de clústeres Kubernetes: gestión de namespaces, deployments, configuración de Ingress, certificados SSL y troubleshooting con k9s.</p>
+              <h3 data-i18n="about_c2_title">Orquestación y Resiliencia</h3>
+              <p data-i18n="about_c2_desc">Administración avanzada de clústeres Kubernetes: gestión de namespaces, deployments, configuración de Ingress, certificados SSL y troubleshooting con k9s.</p>
             </div>
           </div>
           <div class="about-card">
             <div class="card-icon"><i class="fas fa-shield-halved"></i></div>
             <div class="card-text">
-              <h3>Seguridad e Inmutabilidad</h3>
-              <p>Aislamiento de red (VPC), automatización con Terraform y abstracción de credenciales críticas mediante inyección dinámica de Kubernetes Secrets.</p>
+              <h3 data-i18n="about_c3_title">Seguridad e Inmutabilidad</h3>
+              <p data-i18n="about_c3_desc">Aislamiento de red (VPC), automatización con Terraform y abstracción de credenciales críticas mediante inyección dinámica de Kubernetes Secrets.</p>
             </div>
           </div>
         </div>
@@ -106,8 +107,8 @@
 
     <section class="pipeline-showroom">
       <div class="showroom-container">
-        <p class="section-tag-center">DEMO VISUAL</p>
-        <h3 class="showroom-title">Simulación del Pipeline GitOps Activo</h3>
+        <p class="section-tag-center" data-i18n="tag_demo">DEMO VISUAL</p>
+        <h3 class="showroom-title" data-i18n="demo_title">Simulación del Pipeline GitOps Activo</h3>
         <div class="pipeline-visual">
           <div class="pipeline-node done"><i class="fas fa-code"></i><span>Push (Git)</span></div>
           <div class="pipeline-line done"></div>
@@ -122,8 +123,8 @@
 
     <section class="skills-section" id="skills">
       <div class="skills-container">
-        <p class="section-tag">COMPETENCIAS</p>
-        <h2>Habilidades y herramientas críticas</h2>
+        <p class="section-tag" data-i18n="tag_skills">COMPETENCIAS</p>
+        <h2 data-i18n="skills_title">Habilidades y herramientas críticas</h2>
         
         <div class="skills-grid">
           <div class="skill-group-card">
@@ -131,23 +132,23 @@
               <i class="fas fa-infinity icon-cicd"></i>
               <h3>CI/CD & Branching</h3>
             </div>
-            <p>Diseño y mantenimiento de automatizaciones en GitHub Actions, Jenkins y GitLab CI. Implementación de flujos de trabajo basados en Feature Branches y GitFlow.</p>
+            <p data-i18n="skill_cicd">Diseño y mantenimiento de automatizaciones en GitHub Actions, Jenkins y GitLab CI. Implementación de flujos de trabajo basados en Feature Branches y GitFlow.</p>
           </div>
 
           <div class="skill-group-card">
             <div class="skill-group-header">
               <i class="fab fa-docker icon-docker"></i>
-              <h3>Orquestación (K8s & OpenShift)</h3>
+              <h3 data-i18n="skill_k8s_title">Orquestación (K8s & OpenShift)</h3>
             </div>
-            <p>Despliegue de microservicios, troubleshooting operativo, segregación de entornos mediante Namespaces, e infraestructura declarativa con ArgoCD.</p>
+            <p data-i18n="skill_k8s_desc">Despliegue de microservicios, troubleshooting operativo, segregación de entornos mediante Namespaces, e infraestructura declarativa con ArgoCD.</p>
           </div>
 
           <div class="skill-group-card">
             <div class="skill-group-header">
               <i class="fab fa-aws icon-aws"></i>
-              <h3>Cloud Pública (AWS / Azure)</h3>
+              <h3 data-i18n="skill_cloud_title">Cloud Pública (AWS / Azure)</h3>
             </div>
-            <p>Aprovisionamiento de arquitectura en la nube: nodos computacionales EC2, RDS, AWS ECS, balanceadores ALB y monitorización de workloads en producción. Certificación AWS Cloud Practitioner.</p>
+            <p data-i18n="skill_cloud_desc">Aprovisionamiento de arquitectura en la nube: nodos computacionales EC2, RDS, AWS ECS, balanceadores ALB y monitorización de workloads en producción. Certificación AWS Cloud Practitioner.</p>
           </div>
 
           <div class="skill-group-card">
@@ -155,7 +156,7 @@
               <i class="fas fa-bolt icon-iac"></i>
               <h3>Infrastructure as Code</h3>
             </div>
-            <p>Desarrollo y modularización de scripts en Terraform para despliegues inmutables y reproducibles, evitando la configuración manual en consola.</p>
+            <p data-i18n="skill_iac_desc">Desarrollo y modularización de scripts en Terraform para despliegues inmutables y reproducibles, evitando la configuración manual en consola.</p>
           </div>
 
           <div class="skill-group-card">
@@ -163,30 +164,28 @@
               <i class="fas fa-terminal icon-net"></i>
               <h3>Scripting & Linux System</h3>
             </div>
-            <p>Automatización de tareas complejas en servidores Linux mediante scripts nativos en Bash y desarrollo enfocado a infraestructura con Python.</p>
+            <p data-i18n="skill_linux_desc">Automatización de tareas complejas en servidores Linux mediante scripts nativos en Bash y desarrollo enfocado a infraestructura con Python.</p>
           </div>
 
           <div class="skill-group-card">
             <div class="skill-group-header">
               <i class="fas fa-eye icon-obs"></i>
-              <h3>Observabilidad Avanzada</h3>
+              <h3 data-i18n="skill_obs_title">Observabilidad Avanzada</h3>
             </div>
-            <p>Monitorización y recolección de métricas de clústeres y pods en tiempo real mediante stacks de Prometheus y dashboards dinámicos en Grafana.</p>
+            <p data-i18n="skill_obs_desc">Monitorización y recolección de métricas de clústeres y pods en tiempo real mediante stacks de Prometheus y dashboards dinámicos en Grafana.</p>
           </div>
         </div>
       </div>
     </section>
 
-    
-      <d<section class="projects-section" id="projects">
+    <section class="projects-section" id="projects">
       <div class="projects-container">
-        <p class="section-tag">DEMOSTRACIÓN</p>
-        <h2>Proyectos destacados</h2>
+        <p class="section-tag" data-i18n="tag_projects">DEMOSTRACIÓN</p>
+        <h2 data-i18n="projects_title">Proyectos destacados</h2>
         
-        <!-- BARRA DE BÚSQUEDA Y FILTROS ESTILO LARRY -->
         <div class="projects-filter-wrapper">
           <div class="filter-tabs">
-            <button class="filter-btn active" data-filter="todos">Todos</button>
+            <button class="filter-btn active" data-filter="todos" data-i18n="filter_all">Todos</button>
             <button class="filter-btn" data-filter="aws">AWS</button>
             <button class="filter-btn" data-filter="kubernetes">Kubernetes</button>
             <button class="filter-btn" data-filter="cicd">CI/CD</button>
@@ -197,182 +196,189 @@
             <span class="search-counter" id="project-counter">8 de 8 proyectos</span>
             <div class="search-input-wrapper">
               <i class="fas fa-search search-icon"></i>
-              <input type="text" id="project-search" placeholder="Buscar por servicio o proyecto...">
+              <input type="text" id="project-search" data-i18n-placeholder="search_placeholder" placeholder="Buscar por servicio o proyecto...">
             </div>
           </div>
         </div>
         
-        <!-- REJILLA DE PROYECTOS (8 TARJETAS) -->
-        <div class="projects-showcase-grid" id="projects-grid">
+        <div class="projects-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; width: 100%; box-sizing: border-box;">
           
-          <!-- PROYECTO 1 -->
-          <div class="project-premium-card reveal" data-tags="iac aws vpc alb ec2">
-            <div class="project-media">
-              <div class="mock-terminal">
-                <div class="terminal-header">
-                  <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-                  <span class="terminal-title">terraform@iac-runner:~</span>
-                </div>
-                <div class="terminal-body"><p class="t-success">✨ Apply complete! Resources: 12 added.</p></div>
+          <div class="project-card reveal" style="background: rgba(30, 41, 59, 0.4); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: 12px; padding: 25px; transition: all 0.3s ease; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); box-sizing: border-box;" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 10px 30px rgba(59, 130, 246, 0.2)'; this.style.borderColor='rgba(59, 130, 246, 0.3)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 20px rgba(0, 0, 0, 0.2)'; this.style.borderColor='rgba(255, 255, 255, 0.05)';">
+            <div style="display: flex; flex-direction: column; gap: 15px; flex-grow: 1;">
+              <div style="background: rgba(14, 165, 233, 0.1); color: #38bdf8; border: 1px solid rgba(14, 165, 233, 0.2); display: inline-block; align-self: flex-start; padding: 4px 12px; border-radius: 4px; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;" data-i18n="p1_badge">PROFESIONAL</div>
+              <h3 style="font-size: 1.4rem; color: #f8fafc; font-weight: 700; margin: 0;" data-i18n="p1_title">Infraestructura de Red y Compute AWS con IaC</h3>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                <span style="background: #1e293b; color: #38bdf8; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem;">Terraform</span>
+                <span style="background: #1e293b; color: #38bdf8; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem;">AWS EC2</span>
+                <span style="background: #1e293b; color: #38bdf8; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem;">VPC</span>
               </div>
-            </div>
-            <div class="project-info">
-              <div class="project-badge level-prof">Profesional</div>
-              <h3>Infraestructura de Red y Compute AWS con IaC</h3>
-              <div class="project-tags"><span>Terraform</span><span>AWS EC2</span><span>VPC</span></div>
-              <p>Despliegue de una arquitectura modular y scalable compuesta por subredes públicas y privadas.</p>
-              <a href="https://github.com/javisanz23" target="_blank" class="btn-project-github"><i class="fab fa-github"></i> GitHub</a>
-            </div>
-          </div>
-
-          <!-- PROYECTO 2 -->
-          <div class="project-premium-card reveal" data-tags="kubernetes cicd secrets github-actions">
-            <div class="project-media">
-              <div class="mock-terminal">
-                <div class="terminal-header">
-                  <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-                  <span class="terminal-title">javi@kubepulse:~$</span>
-                </div>
-                <div class="terminal-body"><p class="t-success">✅ SecretKeyRef: Credentials injected successfully.</p></div>
-              </div>
-            </div>
-            <div class="project-info">
-              <div class="project-badge level-adv">Avanzado</div>
-              <h3>KubePulse: Microservicios Distribuidos</h3>
-              <div class="project-tags"><span>Kubernetes</span><span>GitHub Actions</span><span>Secrets</span></div>
-              <p>Pipeline CI/CD que compila y sube imágenes a Docker Hub, orquestándose de forma segura.</p>
-              <a href="https://github.com/javisanz23" target="_blank" class="btn-project-github"><i class="fab fa-github"></i> GitHub</a>
-            </div>
-          </div>
-
-          <!-- PROYECTO 3 -->
-          <div class="project-premium-card reveal" data-tags="argocd kubernetes cicd helm gitops">
-            <div class="project-media">
-              <div class="mock-terminal">
-                <div class="terminal-header">
-                  <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-                  <span class="terminal-title">argocd@kube-controller:~</span>
-                </div>
-                <div class="terminal-body argocd-logs">
-                  <p class="t-comment"># Verificando estado de sincronización con el repositorio Git...</p>
-                  <p>INFO[0000] Checking target relation with Git repository...</p>
-                  <p class="t-warning">WARN[0002] Cluster state out of sync (Desired != Live)</p>
-                  <p class="t-info">🔄 Syncing application 'portfolio-prod' to revision e7b4f2c...</p>
-                  <p class="t-success">🚀 Successfully synced! Status: HEALTHY (Synced)</p>
-                </div>
-              </div>
-            </div>
-            <div class="project-info">
-              <div class="project-badge level-gitops">GitOps & Automatización</div>
-              <h3>GitOps Pipeline: Despliegue Continuo con ArgoCD</h3>
-              <div class="project-tags"><span>ArgoCD</span><span>Kubernetes</span><span>Helm</span><span>GitOps</span></div>
-              
-              <p class="project-description">
-                Implementación de un flujo GitOps real aislando el repositorio de código de la infraestructura. ArgoCD monitoriza el estado del clúster de Kubernetes, aplicando automáticamente los cambios declarados en Git y corrigiendo cualquier desviación manual no autorizada (Drift Detection).
-              </p>
-
-              <div class="project-metrics-box">
-                <h5><i class="fas fa-chart-bar"></i> Impacto e Ingeniería:</h5>
-                <ul>
-                  <li><i class="fas fa-check-circle"></i> <strong>Tiempo de despliegue:</strong> Reducido de 15 minutos a menos de 10 segundos tras hacer un Git Push.</li>
-                  <li><i class="fas fa-check-circle"></i> <strong>Seguridad (Hardening):</strong> Cero credenciales de producción o de Kubernetes expuestas en la plataforma de CI (GitHub Actions).</li>
-                  <li><i class="fas fa-check-circle"></i> <strong>Resiliencia:</strong> Mitigación total de errores humanos gracias a la reconciliación e inmutabilidad del estado del clúster.</li>
+              <p style="color: #94a3b8; line-height: 1.6; font-size: 0.95rem; margin: 0;" data-i18n="p1_desc">Despliegue automatizado de una arquitectura de red modular y escalable compuesta por subredes públicas y privadas, garantizando el aislamiento de capas de cómputo en AWS.</p>
+              <div style="margin-top: 5px; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 15px;">
+                <h4 style="font-size: 1rem; color: #f8fafc; margin: 0 0 10px 0; display: flex; align-items: center; gap: 8px;"><i class="fa-solid fa-chart-line" style="color: #38bdf8;"></i> <span data-i18n="impact_title">Impacto e Ingeniería:</span></h4>
+                <ul style="list-style-type: disc; padding-left: 20px; color: #94a3b8; line-height: 1.5; margin: 0; font-size: 0.9rem;">
+                  <li style="margin-bottom: 6px;"><strong style="color: #cbd5e1;" data-i18n="p1_li1_title">Seguridad Perimetral:</strong> <span data-i18n="p1_li1_desc">Aislamiento estricto de instancias EC2 críticas sin direccionamiento público directo.</span></li>
+                  <li><strong style="color: #cbd5e1;" data-i18n="p1_li2_title">IaC Reutilizable:</strong> <span data-i18n="p1_li2_desc">Diseño basado en módulos limpios de Terraform que reducen los tiempos de replicación de entornos.</span></li>
                 </ul>
               </div>
-
-              <a href="https://github.com/javisanz23/k8s-gitops-manifests" target="_blank" class="btn-project-github-premium">
-                <i class="fab fa-github"></i> Explorar Código Fuente
-              </a>
             </div>
-          </div>
-          
-          <!-- PROYECTO 4 (Próximo) -->
-          <div class="project-premium-card" data-tags="cloud terraform aws docker cicd">
-  <div class="project-premium-badge">
-    <i class="fa-solid fa-cloud"></i> Cloud &amp; IaC
-  </div>
-  <div class="project-premium-content">
-    <h3>AWS ECS Fargate &amp; Terraform Infrastructure</h3>
-    <p>
-      Diseño y despliegue automatizado de una arquitectura de microservicios sin servidores (Serverless) altamente disponible en AWS utilizando Infraestructura como Código (IaC).
-    </p>
-    <div class="project-premium-tags">
-      <span><i class="fa-brands fa-aws"></i> AWS</span>
-      <span><i class="fa-solid fa-code"></i> Terraform</span>
-      <span><i class="fa-solid fa-cubes"></i> ECS Fargate</span>
-      <span><i class="fa-brands fa-docker"></i> Docker</span>
-      <span><i class="fa-solid fa-network-wired"></i> VPC</span>
-      <span><i class="fa-solid fa-chart-line"></i> CloudWatch</span>
-    </div>
-    <div class="project-premium-actions">
-      <a href="https://github.com/javisanz23/aws-ecs-fargate-microservices" target="_blank" class="project-btn github-btn">
-        <i class="fa-brands fa-github"></i> Código en GitHub
-      </a>
-    </div>
-  </div>
-</div>
+            <div style="margin-top: auto; display: flex; width: 100%;"><a href="https://github.com/javisanz23/sysops-shield" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: center; gap: 10px; color: #cbd5e1; background: #0f172a; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-size: 0.95rem; font-weight: 600; width: 100%; border: 1px solid rgba(255, 255, 255, 0.1); transition: all 0.2s ease; box-shadow: box-sizing: border-box;" onmouseover="this.style.background='#0ea5e9'; this.style.color='#ffffff';" onmouseout="this.style.background='#0f172a'; this.style.color='#cbd5e1';"><i class="fab fa-github"></i> GitHub</a></div>
           </div>
 
-          <!-- PROYECTO 5 (Próximo) -->
-          <div class="project-premium-card reveal" data-tags="aws iam cloudtrail governance security">
-            <div class="project-media"><div class="mock-terminal" style="background:#111827; height:120px; display:flex; align-items:center; justify-content:center; color:#4b5563;"><i class="fas fa-shield-halved fa-2x"></i></div></div>
-            <div class="project-info">
-              <div class="project-badge level-prof">Seguridad</div>
-              <h3>Gobernanza y Hardening Multi-Cuenta AWS IAM</h3>
-              <div class="project-tags"><span>AWS Organizations</span><span>IAM</span><span>CloudTrail</span></div>
-              <p>Estrategia de aislamiento de entornos corporativos y políticas de control de servicios estrictas.</p>
-              <a href="https://github.com/javisanz23" target="_blank" class="btn-project-github"><i class="fab fa-github"></i> GitHub</a>
+          <div class="project-card reveal" style="background: rgba(30, 41, 59, 0.4); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: 12px; padding: 25px; transition: all 0.3s ease; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); box-sizing: border-box;" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 10px 30px rgba(59, 130, 246, 0.2)'; this.style.borderColor='rgba(59, 130, 246, 0.3)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 4px 20px rgba(0, 0, 0, 0.2)'; this.style.borderColor='rgba(255, 255, 255, 0.05)';">
+            <div style="display: flex; flex-direction: column; gap: 15px; flex-grow: 1;">
+              <div style="background: rgba(234, 179, 8, 0.1); color: #eab308; border: 1px solid rgba(234, 179, 8, 0.2); display: inline-block; align-self: flex-start; padding: 4px 12px; border-radius: 4px; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;" data-i18n="p2_badge">AVANZADO</div>
+              <h3 style="font-size: 1.4rem; color: #f8fafc; font-weight: 700; margin: 0;" data-i18n="p2_title">KubePulse: Microservicios Distribuidos</h3>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                <span style="background: #1e293b; color: #38bdf8; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem;">Kubernetes</span>
+                <span style="background: #1e293b; color: #38bdf8; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem;">GitHub Actions</span>
+                <span style="background: #1e293b; color: #38bdf8; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem;">Secrets</span>
+              </div>
+              <p style="color: #94a3b8; line-height: 1.6; font-size: 0.95rem; margin: 0;" data-i18n="p2_desc">Pipeline de CI/CD integral que compila de forma automatizada y distribuye imágenes Docker optimizadas hacia Docker Hub, orquestándolas de forma segura en un clúster.</p>
+              <div style="margin-top: 5px; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 15px;">
+                <h4 style="font-size: 1rem; color: #f8fafc; margin: 0 0 10px 0; display: flex; align-items: center; gap: 8px;"><i class="fa-solid fa-chart-line" style="color: #eab308;"></i> <span data-i18n="impact_title">Impacto e Ingeniería:</span></h4>
+                <ul style="list-style-type: disc; padding-left: 20px; color: #94a3b8; line-height: 1.5; margin: 0; font-size: 0.9rem;">
+                  <li style="margin-bottom: 6px;"><strong style="color: #cbd5e1;" data-i18n="p2_li1_title">Inyección Segura:</strong> <span data-i18n="p2_li1_desc">Cifrado estricto mediante SecretKeyRef evitando la exposición de contraseñas críticas en los manifiestos.</span></li>
+                  <li><strong style="color: #cbd5e1;" data-i18n="p2_li2_title">Builds Eficientes:</strong> <span data-i18n="p2_li2_desc">Configuración óptima de capas cacheada de Docker reduciendo un 40% el tiempo total de compilación.</span></li>
+                </ul>
+              </div>
             </div>
+            <div style="margin-top: auto; display: flex; width: 100%;"><a href="https://github.com/javisanz23/kubepulse" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: center; gap: 10px; color: #cbd5e1; background: #0f172a; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-size: 0.95rem; font-weight: 600; width: 100%; border: 1px solid rgba(255, 255, 255, 0.1); transition: all 0.2s ease; box-shadow: box-sizing: border-box;" onmouseover="this.style.background='#0ea5e9'; this.style.color='#ffffff';" onmouseout="this.style.background='#0f172a'; this.style.color='#cbd5e1';"><i class="fab fa-github"></i> GitHub</a></div>
           </div>
 
-          <!-- PROYECTO 6 (Próximo) -->
-          <div class="project-premium-card reveal" data-tags="prometheus grafana monitoring observabilidad">
-            <div class="project-media"><div class="mock-terminal" style="background:#111827; height:120px; display:flex; align-items:center; justify-content:center; color:#4b5563;"><i class="fas fa-chart-line fa-2x"></i></div></div>
-            <div class="project-info">
-              <div class="project-badge level-adv">Métricas</div>
-              <h3>Central de Monitoreo: Prometheus & Grafana Stack</h3>
-              <div class="project-tags"><span>Prometheus</span><span>Grafana</span><span>Observabilidad</span></div>
-              <p>Dashboards analíticos para recolectar métricas de rendimiento en caliente de Kubernetes.</p>
-              <a href="https://github.com/javisanz23" target="_blank" class="btn-project-github"><i class="fab fa-github"></i> GitHub</a>
+          <div class="project-card reveal" style="background: rgba(30, 41, 59, 0.4); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: 12px; padding: 25px; transition: all 0.3s ease; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); box-sizing: border-box;">
+            <div style="display: flex; flex-direction: column; gap: 15px; flex-grow: 1;">
+              <div style="background: rgba(168, 85, 247, 0.1); color: #a855f7; border: 1px solid rgba(168, 85, 247, 0.2); display: inline-block; align-self: flex-start; padding: 4px 12px; border-radius: 4px; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;" data-i18n="p3_badge">GITOPS & AUTOMATIZACIÓN</div>
+              <h3 style="font-size: 1.4rem; color: #f8fafc; font-weight: 700; margin: 0;" data-i18n="p3_title">GitOps Pipeline: Despliegue Continuo con ArgoCD</h3>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                <span style="background: #1e293b; color: #38bdf8; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem;">ArgoCD</span>
+                <span style="background: #1e293b; color: #38bdf8; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem;">Kubernetes</span>
+                <span style="background: #1e293b; color: #38bdf8; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem;">Helm</span>
+              </div>
+              <p style="color: #94a3b8; line-height: 1.6; font-size: 0.95rem; margin: 0;" data-i18n="p3_desc">Implementación de un flujo GitOps real aislando el repositorio de código de la infraestructura. ArgoCD monitoriza el clúster de Kubernetes, aplicando automáticamente los cambios declarados en Git.</p>
+              <div style="margin-top: 5px; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 15px;">
+                <h4 style="font-size: 1rem; color: #f8fafc; margin: 0 0 10px 0; display: flex; align-items: center; gap: 8px;"><i class="fa-solid fa-chart-line" style="color: #a855f7;"></i> <span data-i18n="impact_title">Impacto e Ingeniería:</span></h4>
+                <ul style="list-style-type: disc; padding-left: 20px; color: #94a3b8; line-height: 1.5; margin: 0; font-size: 0.9rem;">
+                  <li style="margin-bottom: 6px;"><strong style="color: #cbd5e1;" data-i18n="p3_li1_title">Despliegue ágil:</strong> <span data-i18n="p3_li1_desc">Sincronización automática de recursos del clúster en menos de 10 segundos tras cada Git Push.</span></li>
+                  <li><strong style="color: #cbd5e1;" data-i18n="p3_li2_title">Hardening:</strong> <span data-i18n="p3_li2_desc">Eliminación de credenciales expuestas en la plataforma de CI al delegar la sincronización a un agente interno.</span></li>
+                </ul>
+              </div>
             </div>
+            <div style="margin-top: auto; display: flex; width: 100%;"><a href="https://github.com/javisanz23/k8s-gitops-manifests" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: center; gap: 10px; color: #cbd5e1; background: #0f172a; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-size: 0.95rem; font-weight: 600; width: 100%; border: 1px solid rgba(255, 255, 255, 0.1);"><i class="fab fa-github"></i> GitHub</a></div>
           </div>
 
-          <!-- PROYECTO 7 (Próximo) -->
-          <div class="project-premium-card reveal" data-tags="jenkins cicd pipelines bash docker">
-            <div class="project-media"><div class="mock-terminal" style="background:#111827; height:120px; display:flex; align-items:center; justify-content:center; color:#4b5563;"><i class="fab fa-jenkins fa-2x"></i></div></div>
-            <div class="project-info">
-              <div class="project-badge level-prof">Automatización</div>
-              <h3>Pipelines Multirama con Jenkins Declarative</h3>
-              <div class="project-tags"><span>Jenkins</span><span>Docker</span><span>Bash</span></div>
-              <p>Automatización de empaquetado de artefactos y disparadores webhooks integrados con repositorios.</p>
-              <a href="https://github.com/javisanz23" target="_blank" class="btn-project-github"><i class="fab fa-github"></i> GitHub</a>
+          <div class="project-card reveal" style="background: rgba(30, 41, 59, 0.4); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: 12px; padding: 25px; transition: all 0.3s ease; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); box-sizing: border-box;">
+            <div style="display: flex; flex-direction: column; gap: 15px; flex-grow: 1;">
+              <div style="background: rgba(255, 153, 0, 0.1); color: #ff9900; border: 1px solid rgba(255, 153, 0, 0.2); display: inline-block; align-self: flex-start; padding: 4px 12px; border-radius: 4px; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;" data-i18n="p4_badge">CLOUD & INFRAESTRUCTURA</div>
+              <h3 style="font-size: 1.4rem; color: #f8fafc; font-weight: 700; margin: 0;" data-i18n="p4_title">AWS ECS Fargate & Terraform Infrastructure</h3>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                <span style="background: #1e293b; color: #38bdf8; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem;">AWS</span>
+                <span style="background: #1e293b; color: #38bdf8; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem;">Terraform</span>
+                <span style="background: #1e293b; color: #38bdf8; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem;">ECS Fargate</span>
+              </div>
+              <p style="color: #94a3b8; line-height: 1.6; font-size: 0.95rem; margin: 0;" data-i18n="p4_desc">Implementación de un flujo de Infraestructura como Código (IaC) real en AWS. Terraform aprovisiona servicios serverless en ECS detrás de un ALB, garantizando alta disponibilidad.</p>
+              <div style="margin-top: 5px; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 15px;">
+                <h4 style="font-size: 1rem; color: #f8fafc; margin: 0 0 10px 0; display: flex; align-items: center; gap: 8px;"><i class="fa-solid fa-chart-line" style="color: #ff9900;"></i> <span data-i18n="impact_title">Impacto e Ingeniería:</span></h4>
+                <ul style="list-style-type: disc; padding-left: 20px; color: #94a3b8; line-height: 1.5; margin: 0; font-size: 0.9rem;">
+                  <li style="margin-bottom: 6px;"><strong style="color: #cbd5e1;" data-i18n="p4_li1_title">Cero O&M:</strong> <span data-i18n="p4_li1_desc">Enfoque serverless con Fargate, eliminando el mantenimiento de instancias EC2.</span></li>
+                  <li><strong style="color: #cbd5e1;" data-i18n="p4_li2_title">Monitoreo:</strong> <span data-i18n="p4_li2_desc">Centralización de métricas y logs en tiempo real mediante CloudWatch.</span></li>
+                </ul>
+              </div>
             </div>
+            <div style="margin-top: auto; display: flex; width: 100%;"><a href="https://github.com/javisanz23/aws-ecs-fargate-microservices" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: center; gap: 10px; color: #cbd5e1; background: #0f172a; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-size: 0.95rem; font-weight: 600; width: 100%; border: 1px solid rgba(255, 255, 255, 0.1);"><i class="fab fa-github"></i> GitHub</a></div>
           </div>
 
-          <!-- PROYECTO 8 (Próximo) -->
-          <div class="project-premium-card reveal" data-tags="ansible iac linux automation python">
-            <div class="project-media"><div class="mock-terminal" style="background:#111827; height:120px; display:flex; align-items:center; justify-content:center; color:#4b5563;"><i class="fas fa-gears fa-2x"></i></div></div>
-            <div class="project-info">
-              <div class="project-badge level-prof">Configuración</div>
-              <h3>Aprovisionamiento de Nodos Linux con Ansible</h3>
-              <div class="project-tags"><span>Ansible</span><span>Playbooks</span><span>Linux</span></div>
-              <p>Automatización de configuraciones base, endurecimiento de SSH y despliegue automatizado de parches.</p>
-              <a href="https://github.com/javisanz23" target="_blank" class="btn-project-github"><i class="fab fa-github"></i> GitHub</a>
+          <div class="project-card reveal" style="background: rgba(30, 41, 59, 0.4); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: 12px; padding: 25px; transition: all 0.3s ease; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); box-sizing: border-box;">
+            <div style="display: flex; flex-direction: column; gap: 15px; flex-grow: 1;">
+              <div style="background: rgba(168, 85, 247, 0.1); color: #a855f7; border: 1px solid rgba(168, 85, 247, 0.2); display: inline-block; align-self: flex-start; padding: 4px 12px; border-radius: 4px; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;" data-i18n="p5_badge">INNOVACIÓN & IA</div>
+              <h3 style="font-size: 1.4rem; color: #f8fafc; font-weight: 700; margin: 0;" data-i18n="p5_title">GitOps Platform con Inteligencia Artificial</h3>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                <span style="background: #1e293b; color: #38bdf8; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem;">ArgoCD</span>
+                <span style="background: #1e293b; color: #38bdf8; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem;">Groq Llama3.3</span>
+              </div>
+              <p style="color: #94a3b8; line-height: 1.6; font-size: 0.95rem; margin: 0;" data-i18n="p5_desc">Pipeline DevSecOps autónomo de nivel producción. Automatiza el ciclo completo integrando escaneo de vulnerabilidades, Policy-as-Code y un agente de IA que auto-remedia el entorno.</p>
+              <div style="margin-top: 5px; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 15px;">
+                <h4 style="font-size: 1rem; color: #f8fafc; margin: 0 0 10px 0; display: flex; align-items: center; gap: 8px;"><i class="fa-solid fa-chart-line" style="color: #a855f7;"></i> <span data-i18n="impact_title">Impacto e Ingeniería:</span></h4>
+                <ul style="list-style-type: disc; padding-left: 20px; color: #94a3b8; line-height: 1.5; margin: 0; font-size: 0.9rem;">
+                  <li style="margin-bottom: 6px;"><strong style="color: #cbd5e1;" data-i18n="p5_li1_title">Remediación Autónoma:</strong> <span data-i18n="p5_li1_desc">El Agente IA analiza fallos y abre Pull Requests con correcciones automáticas de código en menos de 30 segundos.</span></li>
+                  <li><strong style="color: #cbd5e1;" data-i18n="p5_li2_title">Policy as Code:</strong> <span data-i18n="p5_li2_desc">Bloqueo de pipelines mediante OPA/Conftest al detectar malas prácticas en manifiestos de Kubernetes.</span></li>
+                </ul>
+              </div>
             </div>
+            <div style="margin-top: auto; display: flex; width: 100%;"><a href="https://github.com/javisanz23/gitops-platform" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: center; gap: 10px; color: #cbd5e1; background: #0f172a; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-size: 0.95rem; font-weight: 600; width: 100%; border: 1px solid rgba(255, 255, 255, 0.1);"><i class="fab fa-github"></i> GitHub</a></div>
           </div>
 
-        </div>
-      </div>
-    </section>
+          <div class="project-card reveal" style="background: rgba(30, 41, 59, 0.4); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: 12px; padding: 25px; transition: all 0.3s ease; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); box-sizing: border-box;">
+            <div style="display: flex; flex-direction: column; gap: 15px; flex-grow: 1;">
+              <div style="background: rgba(14, 165, 233, 0.1); color: #38bdf8; border: 1px solid rgba(14, 165, 233, 0.2); display: inline-block; align-self: flex-start; padding: 4px 12px; border-radius: 4px; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;" data-i18n="p6_badge">MONITORIZACIÓN</div>
+              <h3 style="font-size: 1.4rem; color: #f8fafc; font-weight: 700; margin: 0;" data-i18n="p6_title">Centralized Observability Engine</h3>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                <span style="background: #1e293b; color: #38bdf8; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem;">Prometheus</span>
+                <span style="background: #1e293b; color: #38bdf8; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem;">Grafana</span>
+              </div>
+              <p style="color: #94a3b8; line-height: 1.6; font-size: 0.95rem; margin: 0;" data-i18n="p6_desc">Próximo ecosistema de telemetría y monitorización. Recopilación centralizada de métricas de infraestructura y alertas inteligentes automatizadas basadas en umbrales críticos.</p>
+              <div style="margin-top: 5px; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 15px;">
+                <h4 style="font-size: 1rem; color: #f8fafc; margin: 0 0 10px 0; display: flex; align-items: center; gap: 8px;"><i class="fa-solid fa-chart-line" style="color: #38bdf8;"></i> <span data-i18n="impact_title">Impacto e Ingeniería:</span></h4>
+                <ul style="list-style-type: disc; padding-left: 20px; color: #94a3b8; line-height: 1.5; margin: 0; font-size: 0.9rem;">
+                  <li style="margin-bottom: 6px;"><strong style="color: #cbd5e1;" data-i18n="p6_li1_title">Alertas Proactivas:</strong> <span data-i18n="p6_li1_desc">Enrutamiento dinámico de incidencias hacia canales de mensajería para minimizar tiempos de respuesta.</span></li>
+                  <li><strong style="color: #cbd5e1;" data-i18n="p6_li2_title">Dashboards Avanzados:</strong> <span data-i18n="p6_li2_desc">Visualización unificada del estado de salud del sistema, recursos de cómputo y consumo de red.</span></li>
+                </ul>
+              </div>
+            </div>
+            <div style="margin-top: auto; display: flex; width: 100%;"><a href="https://github.com/javisanz23/centralized-observability-engine" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: center; gap: 10px; color: #cbd5e1; background: #0f172a; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-size: 0.95rem; font-weight: 600; width: 100%; border: 1px solid rgba(255, 255, 255, 0.1);"><i class="fab fa-github"></i> GitHub</a></div>
+          </div>
 
+          <div class="project-card reveal" style="background: rgba(30, 41, 59, 0.4); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: 12px; padding: 25px; transition: all 0.3s ease; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); box-sizing: border-box;">
+            <div style="display: flex; flex-direction: column; gap: 15px; flex-grow: 1;">
+              <div style="background: rgba(234, 179, 8, 0.1); color: #eab308; border: 1px solid rgba(234, 179, 8, 0.2); display: inline-block; align-self: flex-start; padding: 4px 12px; border-radius: 4px; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;" data-i18n="p7_badge">DEVSECOPS</div>
+              <h3 style="font-size: 1.4rem; color: #f8fafc; font-weight: 700; margin: 0;" data-i18n="p7_title">Cloud Secrets Storage Vault</h3>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                <span style="background: #1e293b; color: #38bdf8; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem;">Vault</span>
+                <span style="background: #1e293b; color: #38bdf8; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem;">Security</span>
+              </div>
+              <p style="color: #94a3b8; line-height: 1.6; font-size: 0.95rem; margin: 0;" data-i18n="p7_desc">Próxima centralización y gestión segura de credenciales. Reemplazo de variables de entorno estáticas por inyección dinámica y rotación automatizada de llaves y API keys.</p>
+              <div style="margin-top: 5px; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 15px;">
+                <h4 style="font-size: 1rem; color: #f8fafc; margin: 0 0 10px 0; display: flex; align-items: center; gap: 8px;"><i class="fa-solid fa-chart-line" style="color: #eab308;"></i> <span data-i18n="impact_title">Impacto e Ingeniería:</span></h4>
+                <ul style="list-style-type: disc; padding-left: 20px; color: #94a3b8; line-height: 1.5; margin: 0; font-size: 0.9rem;">
+                  <li style="margin-bottom: 6px;"><strong style="color: #cbd5e1;" data-i18n="p7_li1_title">Zero Hardcoded Secrets:</strong> <span data-i18n="p7_li1_desc">Mitigación total del riesgo de filtración de claves en repositorios públicos.</span></li>
+                  <li><strong style="color: #cbd5e1;" data-i18n="p7_li2_title">Auditoría Estricta:</strong> <span data-i18n="p7_li2_desc">Trazabilidad total de accesos permitiendo conocer qué servicio leyó cada secreto.</span></li>
+                </ul>
+              </div>
+            </div>
+            <div style="margin-top: auto; display: flex; width: 100%;"><a href="https://github.com/javisanz23/cloud-secrets-storage-vault" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: center; gap: 10px; color: #cbd5e1; background: #0f172a; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-size: 0.95rem; font-weight: 600; width: 100%; border: 1px solid rgba(255, 255, 255, 0.1);"><i class="fab fa-github"></i> GitHub</a></div>
+          </div>
+
+          <div class="project-card reveal" style="background: rgba(30, 41, 59, 0.4); border: 1px solid rgba(255, 255, 255, 0.05); border-radius: 12px; padding: 25px; transition: all 0.3s ease; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2); box-sizing: border-box;">
+            <div style="display: flex; flex-direction: column; gap: 15px; flex-grow: 1;">
+              <div style="background: rgba(168, 85, 247, 0.1); color: #a855f7; border: 1px solid rgba(168, 85, 247, 0.2); display: inline-block; align-self: flex-start; padding: 4px 12px; border-radius: 4px; font-size: 0.75rem; font-weight: bold; text-transform: uppercase;" data-i18n="p8_badge">INFRAESTRUCTURA COMO CÓDIGO</div>
+              <h3 style="font-size: 1.4rem; color: #f8fafc; font-weight: 700; margin: 0;" data-i18n="p8_title">Multi-Environment GitOps Architecture</h3>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+                <span style="background: #1e293b; color: #38bdf8; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem;">Helm v3</span>
+                <span style="background: #1e293b; color: #38bdf8; padding: 4px 10px; border-radius: 4px; font-size: 0.8rem;">Kustomize</span>
+              </div>
+              <p style="color: #94a3b8; line-height: 1.6; font-size: 0.95rem; margin: 0;" data-i18n="p8_desc">Próxima segmentación de entornos con GitOps. Escalado lógico modular utilizando empaquetamiento de Helm y parches de Kustomize para aislar Desarrollo, Staging y Producción.</p>
+              <div style="margin-top: 5px; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 15px;">
+                <h4 style="font-size: 1rem; color: #f8fafc; margin: 0 0 10px 0; display: flex; align-items: center; gap: 8px;"><i class="fa-solid fa-chart-line" style="color: #a855f7;"></i> <span data-i18n="impact_title">Impacto e Ingeniería:</span></h4>
+                <ul style="list-style-type: disc; padding-left: 20px; color: #94a3b8; line-height: 1.5; margin: 0; font-size: 0.9rem;">
+                  <li style="margin-bottom: 6px;"><strong style="color: #cbd5e1;" data-i18n="p8_li1_title">Aislamiento Lógico:</strong> <span data-i18n="p8_li1_desc">Segmentación absoluta mediante namespaces de Kubernetes y políticas de red restrictivas.</span></li>
+                  <li><strong style="color: #cbd5e1;" data-i18n="p8_li2_title">Dry-run Testing:</strong> <span data-i18n="p8_li2_desc">Capacidad de validar manifiestos antes de impactar las ramas productivas.</span></li>
+                </ul>
+              </div>
+            </div>
+            <div style="margin-top: auto; display: flex; width: 100%;"><a href="https://github.com/javisanz23/multi-environment-gitops-architecture" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: center; gap: 10px; color: #cbd5e1; background: #0f172a; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-size: 0.95rem; font-weight: 600; width: 100%; border: 1px solid rgba(255, 255, 255, 0.1);"><i class="fab fa-github"></i> GitHub</a></div>
+          </div>
+
+        </div> 
+      </div> 
+    </section> 
+    
     <section class="contact-section reveal" id="contact">
       <div class="contact-container">
-        <p class="section-tag">NETWORKING</p>
-        <h2>Hablemos de Automatización y Cloud</h2>
-        <p class="contact-desc">Abierto a debatir sobre arquitecturas distribuidas, pipelines de CI/CD tolerantes a fallos o estrategias avanzadas de monitorización y GitOps.</p>
+        <p class="section-tag" data-i18n="tag_contact">NETWORKING</p>
+        <h2 data-i18n="contact_title">Hablemos de Automatización y Cloud</h2>
+        <p class="contact-desc" data-i18n="contact_desc">Abierto a debatir sobre arquitecturas distribuidas, pipelines de CI/CD tolerantes a fallos o estrategias avanzadas de monitorización y GitOps.</p>
         <div class="contact-actions">
-          <a href="mailto:tu-email@dominio.com" class="btn-contact-action mail-btn"><i class="fas fa-envelope"></i> Enviar Email</a>
-          <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn-contact-action linkedin-btn"><i class="fab fa-linkedin"></i> Conectar en LinkedIn</a>
+          <a href="mailto:javisanz23@gmail.com" class="btn-contact-action mail-btn"><i class="fas fa-envelope"></i> <span data-i18n="contact_email">Enviar Email</span></a>
+          <a href="https://www.linkedin.com/in/f%C2%BA-javier-s%C3%A1nchez-cabezuelo-698a7b3bb/" target="_blank" rel="noopener noreferrer" class="btn-contact-action linkedin-btn"><i class="fab fa-linkedin"></i> <span data-i18n="contact_linkedin">Conectar en LinkedIn</span></a>
         </div>
       </div>
     </section>
@@ -385,6 +391,108 @@
   <a href="#top" id="backToTop" class="back-to-top" title="Volver arriba">▲</a>
 
   <script>
+    let currentLang = 'es';
+    const projectCards = document.querySelectorAll('.project-card');
+    const projectCounter = document.getElementById('project-counter');
+    const searchInput = document.getElementById('project-search');
+    const filterButtons = document.querySelectorAll('.filter-btn');
+
+    const translations = {
+        "es": {
+            "nav_profile": "Perfil", "nav_about": "Enfoque", "nav_skills": "Skills", "nav_projects": "Proyectos", "nav_contact": "Contacto",
+            "hero_available": "Disponible para roles DevOps / Cloud Engineer",
+            "hero_role": "DevOps Engineer | Cloud & GitOps Specialist",
+            "hero_description": "Diseño, despliego y opero infraestructura en la nube con enfoque práctico en Terraform, contenedores, arquitecturas CI/CD bajo filosofía GitOps, seguridad, observabilidad y troubleshooting para entornos reales.",
+            "hero_location": "España - Remoto", "btn_cv": "Descargar CV",
+            "tag_focus": "ENFOQUE", "about_title": "Cultura GitOps y Automatización End-to-End",
+            "about_desc": "Como DevOps Engineer, mi enfoque consiste en erradicar los procesos manuales y asegurar la reproducibilidad de los entornos productivos. Diseño sistemas capaces de escalar de forma elástica, monitorizando la salud del software en tiempo real y garantizando la inmutabilidad de la infraestructura.",
+            "about_c1_title": "Estrategias de Branching y CI/CD", "about_c1_desc": "Diseño de pipelines con disparadores automatizados basados en ramas Feature y GitFlow, controlando la compilación, testing y versionado dinámico.",
+            "about_c2_title": "Orquestación y Resiliencia", "about_c2_desc": "Administración avanzada de clústeres Kubernetes: gestión de namespaces, deployments, configuración de Ingress, certificados SSL y troubleshooting con k9s.",
+            "about_c3_title": "Seguridad e Inmutabilidad", "about_c3_desc": "Aislamiento de red (VPC), automatización con Terraform y abstracción de credenciales críticas mediante inyección dinámica de Kubernetes Secrets.",
+            "tag_demo": "DEMO VISUAL", "demo_title": "Simulación del Pipeline GitOps Activo",
+            "tag_skills": "COMPETENCIAS", "skills_title": "Habilidades y herramientas críticas",
+            "skill_cicd": "Diseño y mantenimiento de automatizaciones en GitHub Actions, Jenkins y GitLab CI. Implementación de flujos de trabajo basados en Feature Branches y GitFlow.",
+            "skill_k8s_title": "Orquestación (K8s & OpenShift)", "skill_k8s_desc": "Despliegue de microservicios, troubleshooting operativo, segregación de entornos mediante Namespaces, e infraestructura declarativa con ArgoCD.",
+            "skill_cloud_title": "Cloud Pública (AWS / Azure)", "skill_cloud_desc": "Aprovisionamiento de arquitectura en la nube: nodos computacionales EC2, RDS, AWS ECS, balanceadores ALB y monitorización de workloads en producción. Certificación AWS Cloud Practitioner.",
+            "skill_iac_desc": "Desarrollo y modularización de scripts en Terraform para despliegues inmutables y reproducibles, evitando la configuración manual en consola.",
+            "skill_linux_desc": "Automatización de tareas complejas en servidores Linux mediante scripts nativos en Bash y desarrollo enfocado a infraestructura con Python.",
+            "skill_obs_title": "Observabilidad Avanzada", "skill_obs_desc": "Monitorización y recolección de métricas de clústeres y pods en tiempo real mediante stacks de Prometheus y dashboards dinámicos en Grafana.",
+            "tag_projects": "DEMOSTRACIÓN", "projects_title": "Proyectos destacados", "filter_all": "Todos", "search_placeholder": "Buscar por servicio o proyecto...",
+            "impact_title": "Impacto e Ingeniería:",
+            "p1_badge": "PROFESIONAL", "p1_title": "Infraestructura de Red y Compute AWS con IaC", "p1_desc": "Despliegue automatizado de una arquitectura de red modular y escalable compuesta por subredes públicas y privadas, garantizando el aislamiento de capas de cómputo en AWS.", "p1_li1_title": "Seguridad Perimetral:", "p1_li1_desc": " Aislamiento estricto de instancias EC2 críticas sin direccionamiento público directo.", "p1_li2_title": "IaC Reutilizable:", "p1_li2_desc": " Diseño basado en módulos limpios de Terraform que reducen los tiempos de replicación de entornos.",
+            "p2_badge": "AVANZADO", "p2_title": "KubePulse: Microservicios Distribuidos", "p2_desc": "Pipeline de CI/CD integral que compila de forma automatizada y distribuye imágenes Docker optimizadas hacia Docker Hub, orquestándolas de forma segura en un clúster.", "p2_li1_title": "Inyección Segura:", "p2_li1_desc": " Cifrado estricto mediante SecretKeyRef evitando la exposición de contraseñas críticas en los manifiestos.", "p2_li2_title": "Builds Eficientes:", "p2_li2_desc": " Configuración óptima de capas cacheada de Docker reduciendo un 40% el tiempo total de compilación.",
+            "p3_badge": "GITOPS & AUTOMATIZACIÓN", "p3_title": "GitOps Pipeline: Despliegue Continuo con ArgoCD", "p3_desc": "Implementación de un flujo GitOps real aislando el repositorio de código de la infraestructura. ArgoCD monitoriza el clúster de Kubernetes, aplicando automáticamente los cambios declarados en Git.", "p3_li1_title": "Despliegue ágil:", "p3_li1_desc": " Sincronización automática de recursos del clúster en menos de 10 segundos tras cada Git Push.", "p3_li2_title": "Hardening:", "p3_li2_desc": " Eliminación de credenciales expuestas en la plataforma de CI al delegar la sincronización a un agente interno.",
+            "p4_badge": "CLOUD & INFRAESTRUCTURA", "p4_title": "AWS ECS Fargate & Terraform Infrastructure", "p4_desc": "Implementación de un flujo de Infraestructura como Código (IaC) real en AWS. Terraform aprovisiona servicios serverless en ECS detrás de un ALB, garantizando alta disponibilidad.", "p4_li1_title": "Cero O&M:", "p4_li1_desc": " Enfoque serverless con Fargate, eliminando el mantenimiento de instancias EC2.", "p4_li2_title": "Monitoreo:", "p4_li2_desc": " Centralización de métricas y logs en tiempo real mediante CloudWatch.",
+            "p5_badge": "INNOVACIÓN & IA", "p5_title": "GitOps Platform con Inteligencia Artificial", "p5_desc": "Pipeline DevSecOps autónomo de nivel producción. Automatiza el ciclo completo integrando escaneo de vulnerabilidades, Policy-as-Code y un agente de IA que auto-remedia el entorno.", "p5_li1_title": "Remediación Autónoma:", "p5_li1_desc": " El Agente IA analiza fallos y abre Pull Requests con correcciones automáticas de código en menos de 30 segundos.", "p5_li2_title": "Policy as Code:", "p5_li2_desc": " Bloqueo de pipelines mediante OPA/Conftest al detectar malas prácticas en manifiestos de Kubernetes.",
+            "p6_badge": "MONITORIZACIÓN", "p6_title": "Centralized Observability Engine", "p6_desc": "Próximo ecosistema de telemetría y monitorización. Recopilación centralizada de métricas de infraestructura y alertas inteligentes automatizadas basadas en umbrales críticos.", "p6_li1_title": "Alertas Proactivas:", "p6_li1_desc": " Enrutamiento dinámico de incidencias hacia canales de mensajería para minimizar tiempos de respuesta.", "p6_li2_title": "Dashboards Avanzados:", "p6_li2_desc": " Visualización unificada del estado de salud del sistema, recursos de cómputo y consumo de red.",
+            "p7_badge": "DEVSECOPS", "p7_title": "Cloud Secrets Storage Vault", "p7_desc": "Próxima centralización y gestión segura de credenciales. Reemplazo de variables de entorno estáticas por inyección dinámica y rotación automatizada de llaves y API keys.", "p7_li1_title": "Zero Hardcoded Secrets:", "p7_li1_desc": " Mitigación total del riesgo de filtración de claves en repositorios públicos.", "p7_li2_title": "Auditoría Estricta:", "p7_li2_desc": " Trazabilidad total de accesos permitiendo conocer qué servicio leyó cada secreto.",
+            "p8_badge": "INFRAESTRUCTURA COMO CÓDIGO", "p8_title": "Multi-Environment GitOps Architecture", "p8_desc": "Próxima segmentación de entornos con GitOps. Escalado lógico modular utilizando empaquetamiento de Helm y parches de Kustomize para aislar Desarrollo, Staging y Producción.", "p8_li1_title": "Aislamiento Lógico:", "p8_li1_desc": " Segmentación absoluta mediante namespaces de Kubernetes y políticas de red restrictivas.", "p8_li2_title": "Dry-run Testing:", "p8_li2_desc": " Capacidad de validar manifiestos antes de impactar las ramas productivas.",
+            "tag_contact": "NETWORKING", "contact_title": "Hablemos de Automatización y Cloud", "contact_desc": "Abierto a debatir sobre arquitecturas distribuidas, pipelines de CI/CD tolerantes a fallos o estrategias avanzadas de monitorización y GitOps.", "contact_email": "Enviar Email", "contact_linkedin": "Conectar en LinkedIn"
+        },
+        "en": {
+            "nav_profile": "Profile", "nav_about": "Focus", "nav_skills": "Skills", "nav_projects": "Projects", "nav_contact": "Contact",
+            "hero_available": "Available for DevOps / Cloud Engineer roles",
+            "hero_role": "DevOps Engineer | Cloud & GitOps Specialist",
+            "hero_description": "I design, deploy, and operate cloud infrastructure with a practical focus on Terraform, containers, CI/CD architectures under GitOps philosophy, security, observability, and troubleshooting for real-world environments.",
+            "hero_location": "Spain - Remote", "btn_cv": "Download CV",
+            "tag_focus": "FOCUS", "about_title": "GitOps Culture and End-to-End Automation",
+            "about_desc": "As a DevOps Engineer, my focus is on eradicating manual processes and ensuring the reproducibility of production environments. I design systems capable of elastic scaling, monitoring software health in real-time, and guaranteeing infrastructure immutability.",
+            "about_c1_title": "Branching Strategies and CI/CD", "about_c1_desc": "Pipeline design with automated triggers based on Feature branches and GitFlow, controlling compilation, testing, and dynamic versioning.",
+            "about_c2_title": "Orchestration and Resilience", "about_c2_desc": "Advanced Kubernetes cluster administration: namespace management, deployments, Ingress configuration, SSL certificates, and troubleshooting with k9s.",
+            "about_c3_title": "Security and Immutability", "about_c3_desc": "Network isolation (VPC), automation with Terraform, and abstraction of critical credentials through dynamic injection of Kubernetes Secrets.",
+            "tag_demo": "VISUAL DEMO", "demo_title": "Active GitOps Pipeline Simulation",
+            "tag_skills": "COMPETENCIES", "skills_title": "Critical skills and tooling",
+            "skill_cicd": "Design and maintenance of automations in GitHub Actions, Jenkins, and GitLab CI. Implementation of workflows based on Feature Branches and GitFlow.",
+            "skill_k8s_title": "Orchestration (K8s & OpenShift)", "skill_k8s_desc": "Microservices deployment, operational troubleshooting, environment segregation via Namespaces, and declarative infrastructure with ArgoCD.",
+            "skill_cloud_title": "Public Cloud (AWS / Azure)", "skill_cloud_desc": "Cloud architecture provisioning: EC2 compute nodes, RDS, AWS ECS, ALB load balancers, and production workload monitoring. AWS Cloud Practitioner certified.",
+            "skill_iac_desc": "Development and modularization of Terraform scripts for immutable and reproducible deployments, avoiding manual console configuration.",
+            "skill_linux_desc": "Automation of complex tasks on Linux servers using native Bash scripts and infrastructure-focused development with Python.",
+            "skill_obs_title": "Advanced Observability", "skill_obs_desc": "Real-time cluster and pod metric monitoring and collection using Prometheus stacks and dynamic Grafana dashboards.",
+            "tag_projects": "SHOWCASE", "projects_title": "Featured Projects", "filter_all": "All", "search_placeholder": "Search by service or project...",
+            "impact_title": "Impact & Engineering:",
+            "p1_badge": "PROFESSIONAL", "p1_title": "AWS Network and Compute Infrastructure with IaC", "p1_desc": "Automated deployment of a modular and scalable network architecture consisting of public and private subnets, ensuring the isolation of compute layers in AWS.", "p1_li1_title": "Perimeter Security:", "p1_li1_desc": " Strict isolation of critical EC2 instances with no direct public addressing.", "p1_li2_title": "Reusable IaC:", "p1_li2_desc": " Design based on clean Terraform modules that reduce environment replication times.",
+            "p2_badge": "ADVANCED", "p2_title": "KubePulse: Distributed Microservices", "p2_desc": "End-to-end CI/CD pipeline that automatically builds and distributes optimized Docker images to Docker Hub, orchestrating them securely in a cluster.", "p2_li1_title": "Secure Injection:", "p2_li1_desc": " Strict encryption via SecretKeyRef preventing exposure of critical passwords in manifests.", "p2_li2_title": "Efficient Builds:", "p2_li2_desc": " Optimal Docker cached layer configuration reducing total build time by 40%.",
+            "p3_badge": "GITOPS & AUTOMATION", "p3_title": "GitOps Pipeline: Continuous Deployment with ArgoCD", "p3_desc": "Implementation of a real GitOps workflow isolating the code repository from the infrastructure. ArgoCD monitors the Kubernetes cluster, automatically applying declared changes from Git.", "p3_li1_title": "Agile Deployment:", "p3_li1_desc": " Automatic synchronization of cluster resources in under 10 seconds after each Git Push.", "p3_li2_title": "Hardening:", "p3_li2_desc": " Elimination of exposed credentials in the CI platform by delegating synchronization to an internal agent.",
+            "p4_badge": "CLOUD & INFRASTRUCTURE", "p4_title": "AWS ECS Fargate & Terraform Infrastructure", "p4_desc": "Implementation of a real Infrastructure as Code (IaC) workflow on AWS. Terraform provisions serverless services in ECS behind an ALB, ensuring high availability.", "p4_li1_title": "Zero O&M:", "p4_li1_desc": " Serverless approach with Fargate, eliminating EC2 instance maintenance.", "p4_li2_title": "Monitoring:", "p4_li2_desc": " Centralization of real-time metrics and logs via CloudWatch.",
+            "p5_badge": "INNOVACIÓN & IA", "p5_title": "GitOps Platform with Artificial Intelligence", "p5_desc": "Production-grade autonomous DevSecOps pipeline. Automates the full cycle integrating vulnerability scanning, Policy-as-Code, and an AI agent that auto-remediates the environment.", "p5_li1_title": "Autonomous Remediation:", "p5_li1_desc": " The AI Agent analyzes failures and opens Pull Requests with automatic code fixes in under 30 seconds.", "p5_li2_title": "Policy as Code:", "p5_li2_desc": " Pipeline blocking via OPA/Conftest upon detecting bad practices in Kubernetes manifests.",
+            "p6_badge": "MONITORING", "p6_title": "Centralized Observability Engine", "p6_desc": "Upcoming telemetry and monitoring ecosystem. Centralized collection of infrastructure metrics and intelligent automated alerts based on critical thresholds.", "p6_li1_title": "Proactive Alerts:", "p6_li1_desc": " Dynamic routing of incidents to messaging channels to minimize response times.", "p6_li2_title": "Advanced Dashboards:", "p6_li2_desc": " Unified visualization of system health status, compute resources, and network consumption.",
+            "p7_badge": "DEVSECOPS", "p7_title": "Cloud Secrets Storage Vault", "p7_desc": "Upcoming centralization and secure management of credentials. Replacing static environment variables with dynamic injection and automated rotation of keys and API keys.", "p7_li1_title": "Zero Hardcoded Secrets:", "p7_li1_desc": " Total mitigation of the risk of key leaks in public repositories.", "p7_li2_title": "Strict Auditing:", "p7_li2_desc": " Full access traceability allowing to know which service read each secret.",
+            "p8_badge": "INFRAESTRUCTURA COMO CÓDIGO", "p8_title": "Multi-Environment GitOps Architecture", "p8_desc": "Upcoming environment segmentation with GitOps. Modular logical scaling using Helm packaging and Kustomize patches to isolate Development, Staging, and Production.", "p8_li1_title": "Logical Isolation:", "p8_li1_desc": " Absolute segmentation using Kubernetes namespaces and restrictive network policies.", "p8_li2_title": "Dry-run Testing:", "p8_li2_desc": " Ability to validate manifests before impacting production branches.",
+            "tag_contact": "NETWORKING", "contact_title": "Let's Talk About Automation & Cloud", "contact_desc": "Open to discussing distributed architectures, fault-tolerant CI/CD pipelines, or advanced monitoring and GitOps strategies.", "contact_email": "Send Email", "contact_linkedin": "Connect on LinkedIn"
+        }
+    };
+
+    function setLanguage(lang) {
+        currentLang = lang;
+        
+        const elements = document.querySelectorAll('[data-i18n]');
+        elements.forEach(el => {
+            const key = el.getAttribute('data-i18n');
+            if (translations[lang] && translations[lang][key]) {
+                el.textContent = translations[lang][key];
+            }
+        });
+
+        const placeholders = document.querySelectorAll('[data-i18n-placeholder]');
+        placeholders.forEach(el => {
+            const key = el.getAttribute('data-i18n-placeholder');
+            if (translations[lang] && translations[lang][key]) {
+                el.setAttribute('placeholder', translations[lang][key]);
+            }
+        });
+
+        const btnEs = document.getElementById('btn-es');
+        const btnEn = document.getElementById('btn-en');
+        if(btnEs && btnEn) {
+            btnEs.style.color = (lang === 'es') ? '#38bdf8' : '#64748b';
+            btnEs.style.fontWeight = (lang === 'es') ? 'bold' : 'normal';
+            btnEn.style.color = (lang === 'en') ? '#38bdf8' : '#64748b';
+            btnEn.style.fontWeight = (lang === 'en') ? 'bold' : 'normal';
+        }
+
+        filterProjects();
+    }
+
     const backToTopBtn = document.getElementById("backToTop");
     window.onscroll = function() {
       if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
@@ -406,11 +514,6 @@
       el.classList.add('reveal');
       observer.observe(el);
     });
-      // LOGICA INTERACTIVA DEL BUSCADOR Y FILTROS ESTILO LARRY
-    const searchInput = document.getElementById('project-search');
-    const filterButtons = document.querySelectorAll('.filter-btn');
-    const projectCards = document.querySelectorAll('.project-premium-card');
-    const projectCounter = document.getElementById('project-counter');
 
     function filterProjects() {
       const searchText = searchInput.value.toLowerCase().trim();
@@ -418,12 +521,16 @@
       let visibleCount = 0;
 
       projectCards.forEach(card => {
-        const tags = card.getAttribute('data-tags').toLowerCase();
         const title = card.querySelector('h3').textContent.toLowerCase();
         const description = card.querySelector('p').textContent.toLowerCase();
         
-        const matchesSearch = title.includes(searchText) || description.includes(searchText) || tags.includes(searchText);
-        const matchesTab = activeFilter === 'todos' || tags.includes(activeFilter);
+        let matchesSearch = title.includes(searchText) || description.includes(searchText);
+        let matchesTab = activeFilter === 'todos';
+        
+        if (activeFilter === 'aws' && (title.includes('aws') || description.includes('aws'))) matchesTab = true;
+        if (activeFilter === 'kubernetes' && (title.includes('kube') || title.includes('observability') || description.includes('cluster') || description.includes('kubernetes'))) matchesTab = true;
+        if (activeFilter === 'cicd' && (title.includes('pipeline') || title.includes('pulse') || description.includes('ci/cd'))) matchesTab = true;
+        if (activeFilter === 'iac' && (title.includes('infrastructure') || title.includes('architecture') || description.includes('terraform') || description.includes('iac'))) matchesTab = true;
 
         if (matchesSearch && matchesTab) {
           card.style.display = "flex";
@@ -433,7 +540,9 @@
         }
       });
 
-      projectCounter.textContent = `${visibleCount} de ${projectCards.length} proyectos`;
+      const deStr = currentLang === 'es' ? ' de ' : ' of ';
+      const projStr = currentLang === 'es' ? ' proyectos' : ' projects';
+      projectCounter.textContent = `${visibleCount}${deStr}${projectCards.length}${projStr}`;
     }
 
     searchInput.addEventListener('input', filterProjects);
@@ -445,6 +554,8 @@
         filterProjects();
       });
     });
+
+    setLanguage('es');
   </script>
 </body>
 </html>
