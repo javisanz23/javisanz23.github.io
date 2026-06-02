@@ -1201,36 +1201,39 @@ footer {
   gap: 20px;
   width: 100%;
 }
-/* --- RESPONSIVE PARA MÓVILES --- */
+/* --- RESPONSIVE POR ETIQUETAS PURAS --- */
 @media (max-width: 768px) {
   
-  /* 1. Forzamos a la barra de navegación a apilarse verticalmente */
-  .navbar, nav, header { 
+  /* Fuerza al contenedor principal (header o nav) a ponerse en vertical */
+  header, nav, .header, .navbar {
     flex-direction: column !important;
-    align-items: center !important;
-    text-align: center;
+    height: auto !important;
     padding: 15px 10px !important;
-    height: auto !important; /* Por si tenía una altura fija */
+    align-items: center !important;
+    display: flex !important;
   }
 
-  /* 2. Separamos el nombre/logo de los enlaces */
-  .logo, .brand, .navbar-brand {
-    margin-bottom: 12px;
+  /* Si tienes el logo/nombre en un div o enlace separado */
+  header > a, header > div, nav > div {
+    margin-bottom: 10px !important;
   }
 
-  /* 3. Ordenamos los enlaces en una cuadrícula limpia o filas sueltas */
-  .nav-links, .menu, nav ul {
-    flex-direction: row !important; /* Se mantienen de lado a lado... */
-    flex-wrap: wrap !important;     /* ...pero si no caben, bajan de línea limpiamente */
+  /* Obliga a la lista de enlaces a envolverse si no cabe en el ancho del móvil */
+  header ul, nav ul, .nav-links, .menu {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important; /* Si no caben de lado, bajan de fila */
     justify-content: center !important;
-    gap: 12px !important;          /* Espacio generoso entre los botones para que no se choquen */
-    padding: 0;
-    width: 100%;
+    gap: 10px !important; /* Espacio entre enlaces */
+    padding: 0 !important;
+    margin: 0 !important;
+    list-style: none !important;
   }
 
-  /* 4. Aseguramos que los enlaces individuales se vean sueltos */
-  .nav-links a, nav ul li a {
-    font-size: 14px; /* Un pelín más pequeño para que quepa mejor en pantallas estrechas */
-    padding: 4px 8px;
+  /* Ajusta el tamaño de los enlaces para pantallas táctiles */
+  header ul li a, nav ul li a, header a, nav a {
+    font-size: 13px !important;
+    padding: 5px 8px !important;
+    display: inline-block !important;
   }
 }
