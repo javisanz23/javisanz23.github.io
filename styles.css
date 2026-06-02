@@ -1202,49 +1202,63 @@ footer {
   width: 100%;
 }
 
-/* --- DISEÑO RESPONSIVO PARA LA NAVBAR --- */
+/* --- DISEÑO RESPONSIVO DEFINITIVO (NAVBAR MOBILE) --- */
 @media (max-width: 768px) {
   
-  /* 1. Permitimos que la barra crezca hacia abajo para albergar dos filas */
-  .navbar {
-    height: auto !important;
-    padding: 12px 0 !important;
-  }
-
-  /* 2. Convertimos el contenedor en una cuadrícula flexible que permite saltos de línea */
-  .nav-container {
+  /* Reset completo del contenedor: permite múltiples filas */
+  .navbar .nav-container {
+    display: flex !important;
+    flex-direction: row !important;
     flex-wrap: wrap !important;
     justify-content: space-between !important;
     align-items: center !important;
-    padding: 0 20px !important;
+    padding: 10px 16px !important;
   }
 
-  /* 3. Posicionamos el Logo arriba a la izquierda */
-  .nav-logo {
-    order: 1 !important;
+  /* El logo se queda fijo a la izquierda en la fila superior */
+  .navbar .nav-logo {
+    flex: 1 !important;
+    text-align: left !important;
   }
 
-  /* 4. Posicionamos el selector de idioma arriba a la derecha */
-  .lang-selector {
-    order: 2 !important;
+  /* El selector de idioma se va a la derecha en la fila superior */
+  .navbar .lang-selector {
+    text-align: right !important;
+    margin: 0 !important;
+    padding: 0 0 0 10px !important;
+    border-left: none !important; /* Quitamos bordes raros si los hubiera */
   }
 
-  /* 5. Forzamos a los enlaces a ocupar todo el ancho abajo y centrarse */
-  .nav-links {
-    order: 3 !important;
+  /* Forzamos a los enlaces a bajar a una nueva fila exclusiva */
+  .navbar .nav-links {
     width: 100% !important;
+    flex-basis: 100% !important; /* Corte de línea obligatorio */
     display: flex !important;
-    flex-wrap: wrap !important;   /* Si la pantalla es ultra estrecha, se acomodan solos */
+    flex-wrap: wrap !important;
     justify-content: center !important;
-    gap: 14px !important;         /* Espacio perfecto para pulsar con el dedo */
-    margin-top: 15px !important;  /* Separación respecto al logo */
-    padding: 5px 0 !important;
+    gap: 8px 10px !important;    /* Espaciado vertical y horizontal constante */
+    margin-top: 14px !important;  /* Separación respecto al logo */
+    padding: 6px 0 0 0 !important;
   }
 
-  /* 6. Ajustes finos para los enlaces individuales */
-  .nav-links a {
-    font-size: 13px !important;
-    padding: 4px 8px !important;
-    white-space: nowrap !important; /* Evita que el icono y el texto se separen en dos líneas */
+  /* Convertimos los enlaces de texto en botones estilo "cápsula" */
+  .navbar .nav-links a {
+    font-size: 12px !important;
+    padding: 6px 12px !important;
+    background: rgba(255, 255, 255, 0.06) !important; /* Fondo sutil translúcido */
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 30px !important; /* Bordes totalmente redondeados */
+    white-space: nowrap !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    color: #e2e8f0 !important;
+    transition: all 0.2s ease;
+  }
+
+  /* Efecto sutil al pulsar los botones del menú */
+  .navbar .nav-links a:active, .navbar .nav-links a:hover {
+    background: rgba(56, 189, 248, 0.2) !important; /* Color azul de tu tema */
+    border-color: #38bdf8 !important;
   }
 }
