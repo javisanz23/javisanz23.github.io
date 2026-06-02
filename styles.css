@@ -1201,39 +1201,46 @@ footer {
   gap: 20px;
   width: 100%;
 }
-/* --- RESPONSIVE POR ETIQUETAS PURAS --- */
+/* --- RESPONSIVE ABSOLUTO CON COMODINES --- */
 @media (max-width: 768px) {
   
-  /* Fuerza al contenedor principal (header o nav) a ponerse en vertical */
-  header, nav, .header, .navbar {
-    flex-direction: column !important;
-    height: auto !important;
-    padding: 15px 10px !important;
-    align-items: center !important;
+  /* Busca cualquier etiqueta o clase que hable de header, nav o navbar y la pone en vertical */
+  header, nav, [class*="header"], [class*="nav"], [class*="navbar"] {
     display: flex !important;
+    flex-direction: column !important; /* Fuerza el orden arriba/abajo */
+    align-items: center !important;
+    justify-content: center !important;
+    height: auto !important;
+    width: 100% !important;
+    padding: 15px 0 !important;
+    float: none !important; /* Por si acaso usa floats antiguos */
   }
 
-  /* Si tienes el logo/nombre en un div o enlace separado */
-  header > a, header > div, nav > div {
-    margin-bottom: 10px !important;
+  /* Fuerza a los bloques internos (nombre por un lado, enlaces por otro) a ocupar todo el ancho */
+  header > div, nav > div, [class*="header"] > div, [class*="nav"] > div {
+    width: 100% !important;
+    text-align: center !important;
+    display: block !important;
+    margin: 5px 0 !important;
   }
 
-  /* Obliga a la lista de enlaces a envolverse si no cabe en el ancho del móvil */
-  header ul, nav ul, .nav-links, .menu {
+  /* Contenedor de los enlaces: cuadrícula flexible centrada */
+  ul, [class*="link"], [class*="menu"], [class*="navigation"] {
     display: flex !important;
     flex-direction: row !important;
-    flex-wrap: wrap !important; /* Si no caben de lado, bajan de fila */
+    flex-wrap: wrap !important; /* Si no caben en una fila, bajan limpiamente */
     justify-content: center !important;
-    gap: 10px !important; /* Espacio entre enlaces */
+    align-items: center !important;
+    gap: 12px !important;
     padding: 0 !important;
-    margin: 0 !important;
+    margin: 10px 0 0 0 !important;
+    width: 100% !important;
     list-style: none !important;
   }
 
-  /* Ajusta el tamaño de los enlaces para pantallas táctiles */
-  header ul li a, nav ul li a, header a, nav a {
-    font-size: 13px !important;
-    padding: 5px 8px !important;
+  /* Los enlaces individuales */
+  li, a {
     display: inline-block !important;
+    float: none !important;
   }
 }
