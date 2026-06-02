@@ -1201,3 +1201,36 @@ footer {
   gap: 20px;
   width: 100%;
 }
+/* --- RESPONSIVE PARA MÓVILES --- */
+@media (max-width: 768px) {
+  
+  /* 1. Forzamos a la barra de navegación a apilarse verticalmente */
+  .navbar, nav, header { 
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center;
+    padding: 15px 10px !important;
+    height: auto !important; /* Por si tenía una altura fija */
+  }
+
+  /* 2. Separamos el nombre/logo de los enlaces */
+  .logo, .brand, .navbar-brand {
+    margin-bottom: 12px;
+  }
+
+  /* 3. Ordenamos los enlaces en una cuadrícula limpia o filas sueltas */
+  .nav-links, .menu, nav ul {
+    flex-direction: row !important; /* Se mantienen de lado a lado... */
+    flex-wrap: wrap !important;     /* ...pero si no caben, bajan de línea limpiamente */
+    justify-content: center !important;
+    gap: 12px !important;          /* Espacio generoso entre los botones para que no se choquen */
+    padding: 0;
+    width: 100%;
+  }
+
+  /* 4. Aseguramos que los enlaces individuales se vean sueltos */
+  .nav-links a, nav ul li a {
+    font-size: 14px; /* Un pelín más pequeño para que quepa mejor en pantallas estrechas */
+    padding: 4px 8px;
+  }
+}
