@@ -1201,46 +1201,50 @@ footer {
   gap: 20px;
   width: 100%;
 }
-/* --- RESPONSIVE ABSOLUTO CON COMODINES --- */
+
+/* --- DISEÑO RESPONSIVO PARA LA NAVBAR --- */
 @media (max-width: 768px) {
   
-  /* Busca cualquier etiqueta o clase que hable de header, nav o navbar y la pone en vertical */
-  header, nav, [class*="header"], [class*="nav"], [class*="navbar"] {
-    display: flex !important;
-    flex-direction: column !important; /* Fuerza el orden arriba/abajo */
-    align-items: center !important;
-    justify-content: center !important;
+  /* 1. Permitimos que la barra crezca hacia abajo para albergar dos filas */
+  .navbar {
     height: auto !important;
-    width: 100% !important;
-    padding: 15px 0 !important;
-    float: none !important; /* Por si acaso usa floats antiguos */
+    padding: 12px 0 !important;
   }
 
-  /* Fuerza a los bloques internos (nombre por un lado, enlaces por otro) a ocupar todo el ancho */
-  header > div, nav > div, [class*="header"] > div, [class*="nav"] > div {
-    width: 100% !important;
-    text-align: center !important;
-    display: block !important;
-    margin: 5px 0 !important;
-  }
-
-  /* Contenedor de los enlaces: cuadrícula flexible centrada */
-  ul, [class*="link"], [class*="menu"], [class*="navigation"] {
-    display: flex !important;
-    flex-direction: row !important;
-    flex-wrap: wrap !important; /* Si no caben en una fila, bajan limpiamente */
-    justify-content: center !important;
+  /* 2. Convertimos el contenedor en una cuadrícula flexible que permite saltos de línea */
+  .nav-container {
+    flex-wrap: wrap !important;
+    justify-content: space-between !important;
     align-items: center !important;
-    gap: 12px !important;
-    padding: 0 !important;
-    margin: 10px 0 0 0 !important;
-    width: 100% !important;
-    list-style: none !important;
+    padding: 0 20px !important;
   }
 
-  /* Los enlaces individuales */
-  li, a {
-    display: inline-block !important;
-    float: none !important;
+  /* 3. Posicionamos el Logo arriba a la izquierda */
+  .nav-logo {
+    order: 1 !important;
+  }
+
+  /* 4. Posicionamos el selector de idioma arriba a la derecha */
+  .lang-selector {
+    order: 2 !important;
+  }
+
+  /* 5. Forzamos a los enlaces a ocupar todo el ancho abajo y centrarse */
+  .nav-links {
+    order: 3 !important;
+    width: 100% !important;
+    display: flex !important;
+    flex-wrap: wrap !important;   /* Si la pantalla es ultra estrecha, se acomodan solos */
+    justify-content: center !important;
+    gap: 14px !important;         /* Espacio perfecto para pulsar con el dedo */
+    margin-top: 15px !important;  /* Separación respecto al logo */
+    padding: 5px 0 !important;
+  }
+
+  /* 6. Ajustes finos para los enlaces individuales */
+  .nav-links a {
+    font-size: 13px !important;
+    padding: 4px 8px !important;
+    white-space: nowrap !important; /* Evita que el icono y el texto se separen en dos líneas */
   }
 }
